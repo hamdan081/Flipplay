@@ -1,0 +1,683 @@
+{
+  "data": [
+    {
+      "mal_id": 1,
+      "title": "Cowboy Bebop",
+      "title_english": "Cowboy Bebop",
+      "title_japanese": "カウボーイビバップ",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/4/19644l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/4/19644.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/4/19644l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/4/19644.jpg"
+        }
+      },
+      "score": 8.75,
+      "episodes": 26,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 24, "name": "Sci-Fi" }
+      ],
+      "studios": [{ "name": "Sunrise" }],
+      "synopsis": "Di tahun 2071, umat manusia telah menjelajahi luar angkasa. Spike Spiegel dan kru Bebop memburu buronan antariksa demi mengais rezeki di tengah intrik masa lalu yang kelam."
+    },
+    {
+      "mal_id": 21,
+      "title": "One Piece",
+      "title_english": "One Piece",
+      "title_japanese": "ONE PIECE",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1244/138851l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1244/138851.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1244/138851l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1244/138851.jpg"
+        }
+      },
+      "score": 8.72,
+      "episodes": 1100,
+      "status": "Currently Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 2, "name": "Adventure" },
+        { "mal_id": 10, "name": "Fantasy" }
+      ],
+      "studios": [{ "name": "Toei Animation" }],
+      "synopsis": "Monkey D. Luffy berlayar bersama kru Topi Jerami melintasi Grand Line untuk menemukan harta karun legendaris One Piece dan menjadi Raja Bajak Laut berikutnya."
+    },
+    {
+      "mal_id": 5114,
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "title_english": "Fullmetal Alchemist: Brotherhood",
+      "title_japanese": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1208/94745l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1208/94745.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1208/94745l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1208/94745.jpg"
+        }
+      },
+      "score": 9.10,
+      "episodes": 64,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 2, "name": "Adventure" },
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 10, "name": "Fantasy" }
+      ],
+      "studios": [{ "name": "Bones" }],
+      "synopsis": "Dua bersaudara Edward dan Alphonse Elric mencari Batu Bertuah demi mengembalikan tubuh mereka setelah eksperimen transmutasi manusia yang terlarang berujung petaka."
+    },
+    {
+      "mal_id": 40748,
+      "title": "Jujutsu Kaisen",
+      "title_english": "Jujutsu Kaisen",
+      "title_japanese": "呪術廻戦",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1171/109222l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1171/109222.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1171/109222l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1171/109222.jpg"
+        }
+      },
+      "score": 8.61,
+      "episodes": 24,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "23 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 10, "name": "Fantasy" }
+      ],
+      "studios": [{ "name": "MAPPA" }],
+      "synopsis": "Yuuji Itadori menelan jari terkutuk Raja Kutukan Ryoumen Sukuna untuk menyelamatkan temannya, membawanya masuk ke dunia penyihir Jujutsu yang berbahaya."
+    },
+    {
+      "mal_id": 38000,
+      "title": "Kimetsu no Yaiba",
+      "title_english": "Demon Slayer: Kimetsu no Yaiba",
+      "title_japanese": "鬼滅の刃",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1286/99889l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1286/99889.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1286/99889.jpg"
+        }
+      },
+      "score": 8.48,
+      "episodes": 26,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "23 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 10, "name": "Fantasy" }
+      ],
+      "studios": [{ "name": "ufotable" }],
+      "synopsis": "Tanjiro Kamado bergabung dengan Korps Pembasmi Iblis demi membalaskan dendam keluarganya dan mengembalikan adik perempuannya, Nezuko, yang berubah menjadi iblis."
+    },
+    {
+      "mal_id": 16498,
+      "title": "Shingeki no Kyojin",
+      "title_english": "Attack on Titan",
+      "title_japanese": "進撃の巨人",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/10/47347l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/10/47347.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/10/47347l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/10/47347.jpg"
+        }
+      },
+      "score": 8.55,
+      "episodes": 25,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 41, "name": "Suspense" }
+      ],
+      "studios": [{ "name": "Wit Studio" }],
+      "synopsis": "Umat manusia bertahan hidup di balik tembok raksasa dari ancaman raksasa pemakan manusia. Eren Yeager bersumpah membasmi seluruh Titan setelah kampung halamannya dihancurkan."
+    },
+    {
+      "mal_id": 20583,
+      "title": "Haikyuu!!",
+      "title_english": "Haikyu!!",
+      "title_japanese": "ハイキュー!!",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/7/61191l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/7/61191.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/7/61191l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/7/61191.jpg"
+        }
+      },
+      "score": 8.44,
+      "episodes": 25,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 30, "name": "Sports" }
+      ],
+      "studios": [{ "name": "Production I.G" }],
+      "synopsis": "Shouyou Hinata bertekad menjadi pemain voli hebat meskipun bertubuh mungil. Bersama rival sekaligus rekan setimnya Tobio Kageyama, mereka membangkitkan kembali tim Karasuno."
+    },
+    {
+      "mal_id": 42249,
+      "title": "Tokyo Revengers",
+      "title_english": "Tokyo Revengers",
+      "title_japanese": "東京リベンジャーズ",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1830/117909l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1830/117909.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1830/117909l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1830/117909.jpg"
+        }
+      },
+      "score": 7.89,
+      "episodes": 24,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "23 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 41, "name": "Supernatural" }
+      ],
+      "studios": [{ "name": "LIDENFILMS" }],
+      "synopsis": "Takemichi Hanagaki terlempar 12 tahun ke masa lalu sekolah menengahnya untuk menyelamatkan mantan pacarnya dari nasib tragis dibunuh oleh geng Tokyo Manji."
+    },
+    {
+      "mal_id": 23273,
+      "title": "Shigatsu wa Kimi no Uso",
+      "title_english": "Your Lie in April",
+      "title_japanese": "四月は君の嘘",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/3/67177l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/3/67177.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/3/67177l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/3/67177.jpg"
+        }
+      },
+      "score": 8.65,
+      "episodes": 22,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "22 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 22, "name": "Romance" },
+        { "mal_id": 19, "name": "Music" }
+      ],
+      "studios": [{ "name": "A-1 Pictures" }],
+      "synopsis": "Kousei Arima kehilangan kemampuan mendengar denting pianonya setelah kematian ibunya. Pertemuannya dengan pemain biola eksentrik Kaori Miyazono perlahan mengubah hidupnya."
+    },
+    {
+      "mal_id": 33352,
+      "title": "Violet Evergarden",
+      "title_english": "Violet Evergarden",
+      "title_japanese": "ヴァイオレット・エヴァーガーデン",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1795/95088l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1795/95088.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1795/95088l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1795/95088.jpg"
+        }
+      },
+      "score": 8.69,
+      "episodes": 13,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 10, "name": "Fantasy" }
+      ],
+      "studios": [{ "name": "Kyoto Animation" }],
+      "synopsis": "Mantan tentara anak tanpa emosi, Violet Evergarden, bekerja sebagai juru ketik surat demi memahami arti kata terakhir dari Mayor Gilbert: 'Aku mencintaimu'."
+    },
+    {
+      "mal_id": 32281,
+      "title": "Kimi no Na wa.",
+      "title_english": "Your Name.",
+      "title_japanese": "君の名は。",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1935/127974l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1935/127974.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1935/127974l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1935/127974.jpg"
+        }
+      },
+      "score": 8.84,
+      "episodes": 1,
+      "status": "Finished Airing",
+      "type": "Movie",
+      "duration": "1 hr 46 min",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 22, "name": "Romance" },
+        { "mal_id": 37, "name": "Supernatural" }
+      ],
+      "studios": [{ "name": "CoMix Wave Films" }],
+      "synopsis": "Mitsuha, gadis desa pegunungan, dan Taki, pemuda Tokyo, mendadak bertukar tubuh secara misterius saat tidur dan mencari hubungan tak kasat mata yang menyatukan mereka."
+    },
+    {
+      "mal_id": 28851,
+      "title": "Koe no Katachi",
+      "title_english": "A Silent Voice",
+      "title_japanese": "聲の形",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1122/96442l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1122/96442.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1122/96442l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1122/96442.jpg"
+        }
+      },
+      "score": 8.93,
+      "episodes": 1,
+      "status": "Finished Airing",
+      "type": "Movie",
+      "duration": "2 hr 10 min",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" }
+      ],
+      "studios": [{ "name": "Kyoto Animation" }],
+      "synopsis": "Shouya Ishida berusaha menebus dosa masa lalunya yang pernah merundung gadis tuli Shouko Nishimiya hingga membuatnya terisolasi dari pergaulan sosial."
+    },
+    {
+      "mal_id": 4224,
+      "title": "Toradora!",
+      "title_english": "Toradora!",
+      "title_japanese": "とらドラ！",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/13/22128l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/13/22128.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/13/22128l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/13/22128.jpg"
+        }
+      },
+      "score": 8.07,
+      "episodes": 25,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 22, "name": "Romance" },
+        { "mal_id": 4, "name": "Comedy" }
+      ],
+      "studios": [{ "name": "J.C.Staff" }],
+      "synopsis": "Ryuuji Takasu yang berwajah menyeramkan namun berhati lembut membuat kesepakatan rahasia dengan Taiga Aisaka si Harimau Mini untuk saling mendekatkan gebetan masing-masing."
+    },
+    {
+      "mal_id": 9989,
+      "title": "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai.",
+      "title_english": "Anohana: The Flower We Saw That Day",
+      "title_japanese": "あの日見た花の名前を僕達はまだ知らない。",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/5/79697l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/5/79697.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/5/79697l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/5/79697.jpg"
+        }
+      },
+      "score": 8.30,
+      "episodes": 11,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "22 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 37, "name": "Supernatural" }
+      ],
+      "studios": [{ "name": "A-1 Pictures" }],
+      "synopsis": "Jintan didatangi oleh arwah Menma, teman masa kecilnya yang meninggal dalam kecelakaan. Sahabat-sahabat lama yang terpisah berkumpul kembali demi mengabulkan permintaan Menma."
+    },
+    {
+      "mal_id": 4181,
+      "title": "Clannad: After Story",
+      "title_english": "Clannad: After Story",
+      "title_japanese": "CLANNAD〜AFTER STORY〜",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1299/110774l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1299/110774.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1299/110774l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1299/110774.jpg"
+        }
+      },
+      "score": 8.93,
+      "episodes": 24,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 22, "name": "Romance" }
+      ],
+      "studios": [{ "name": "Kyoto Animation" }],
+      "synopsis": "Kelanjutan kisah Tomoya Okazaki dan Nagisa Furukawa memasuki masa dewasa, keluarga, pekerjaan, serta cobaan hidup yang menyayat hati namun sarat makna kekeluargaan."
+    },
+    {
+      "mal_id": 48413,
+      "title": "Cyberpunk: Edgerunners",
+      "title_english": "Cyberpunk: Edgerunners",
+      "title_japanese": "サイバーパンク エッジランナーズ",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1817/127464l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1817/127464.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1817/127464l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1817/127464.jpg"
+        }
+      },
+      "score": 8.59,
+      "episodes": 10,
+      "status": "Finished Airing",
+      "type": "ONA",
+      "duration": "24 min per ep",
+      "rating": "R+ - Mild Nudity",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 24, "name": "Sci-Fi" }
+      ],
+      "studios": [{ "name": "Trigger" }],
+      "synopsis": "Seorang anak jalanan bernama David Martinez berusaha bertahan di Night City yang terobsesi dengan modifikasi siber setelah kehilangan segalanya dan menjadi Edgerunner."
+    },
+    {
+      "mal_id": 31043,
+      "title": "Boku dake ga Inai Machi",
+      "title_english": "ERASED",
+      "title_japanese": "僕だけがいない街",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/10/77957l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/10/77957.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/10/77957l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/10/77957.jpg"
+        }
+      },
+      "score": 8.29,
+      "episodes": 12,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "23 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 41, "name": "Suspense" }
+      ],
+      "studios": [{ "name": "A-1 Pictures" }],
+      "synopsis": "Satoru Fujinuma memiliki kekuatan 'Revival' yang memundurkan waktu sesaat sebelum tragedi. Saat ibunya dibunuh, ia terlempar 18 tahun ke masa SD untuk mencegah penculikan berantai."
+    },
+    {
+      "mal_id": 28223,
+      "title": "Death Parade",
+      "title_english": "Death Parade",
+      "title_japanese": "デス・パレード",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/9/71175l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/9/71175.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/9/71175l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/9/71175.jpg"
+        }
+      },
+      "score": 8.16,
+      "episodes": 12,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "23 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 8, "name": "Drama" },
+        { "mal_id": 41, "name": "Suspense" }
+      ],
+      "studios": [{ "name": "Madhouse" }],
+      "synopsis": "Di bar Quindecim, dua jiwa yang baru saja meninggal diuji melalui permainan berisiko tinggi oleh bartender Decim untuk menentukan apakah mereka bereinkarnasi atau jatuh ke kehampaan."
+    },
+    {
+      "mal_id": 44511,
+      "title": "Chainsaw Man",
+      "title_english": "Chainsaw Man",
+      "title_japanese": "チェンソーマン",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1806/126216l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1806/126216.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1806/126216.jpg"
+        }
+      },
+      "score": 8.46,
+      "episodes": 12,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 10, "name": "Fantasy" }
+      ],
+      "studios": [{ "name": "MAPPA" }],
+      "synopsis": "Denji terikat kontrak dengan iblis gergaji Pochita dan bangkit kembali sebagai Chainsaw Man, lalu direkrut oleh Makima ke Divisi Keamanan Publik Khusus Pemburu Iblis."
+    },
+    {
+      "mal_id": 30276,
+      "title": "One Punch Man",
+      "title_english": "One Punch Man",
+      "title_japanese": "ワンパンマン",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/12/76049l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/12/76049.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/12/76049l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/12/76049.jpg"
+        }
+      },
+      "score": 8.50,
+      "episodes": 12,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 4, "name": "Comedy" }
+      ],
+      "studios": [{ "name": "Madhouse" }],
+      "synopsis": "Saitama menjadi terlalu kuat hingga mampu menumbangkan musuh manapun hanya dengan satu pukulan, membuatnya bosan dan mencari lawan sepadan di Asosiasi Pahlawan."
+    },
+    {
+      "mal_id": 51009,
+      "title": "Bocchi the Rock!",
+      "title_english": "Bocchi the Rock!",
+      "title_japanese": "ぼっち・ざ・ろっく！",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1448/127956l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1448/127956.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1448/127956l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1448/127956.jpg"
+        }
+      },
+      "score": 8.78,
+      "episodes": 12,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "23 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 4, "name": "Comedy" },
+        { "mal_id": 19, "name": "Music" }
+      ],
+      "studios": [{ "name": "CloverWorks" }],
+      "synopsis": "Hitori 'Bocchi' Gotou, gadis pemalu dengan kecemasan sosial akut, diundang bergabung dengan Kessoku Band dan perlahan menemukan keberanian bermusik di atas panggung."
+    },
+    {
+      "mal_id": 52299,
+      "title": "Ore dake Level Up na Ken",
+      "title_english": "Solo Leveling",
+      "title_japanese": "俺だけレベルアップな件",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1990/141071l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1990/141071.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1990/141071l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1990/141071.jpg"
+        }
+      },
+      "score": 8.28,
+      "episodes": 12,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "23 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 2, "name": "Adventure" },
+        { "mal_id": 10, "name": "Fantasy" }
+      ],
+      "studios": [{ "name": "A-1 Pictures" }],
+      "synopsis": "Sung Jin-woo, hunter terlemah umat manusia Rank-E, mendapatkan quest rahasia misterius yang memungkinkannya menaikkan level tanpa batas melampaui hunter terkuat dunia."
+    },
+    {
+      "mal_id": 11061,
+      "title": "Hunter x Hunter (2011)",
+      "title_english": "Hunter x Hunter",
+      "title_japanese": "HUNTER×HUNTER（ハンター×ハンター）",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1337/99013l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1337/99013.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/1337/99013.jpg"
+        }
+      },
+      "score": 9.04,
+      "episodes": 148,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "23 min per ep",
+      "rating": "R - 17+",
+      "genres": [
+        { "mal_id": 1, "name": "Action" },
+        { "mal_id": 2, "name": "Adventure" },
+        { "mal_id": 10, "name": "Fantasy" }
+      ],
+      "studios": [{ "name": "Madhouse" }],
+      "synopsis": "Gon Freecss memulai petualangan berbahaya mengikuti Ujian Hunter demi mencari ayahnya Ging yang merupakan Hunter legendaris, menjalin ikatan persahabatan dengan Killua, Kurapika, dan Leorio."
+    },
+    {
+      "mal_id": 11771,
+      "title": "Kuroko no Basket",
+      "title_english": "Kuroko's Basketball",
+      "title_japanese": "黒子のバスケ",
+      "images": {
+        "webp": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/11/50453l.webp",
+          "image_url": "https://cdn.myanimelist.net/images/anime/11/50453.webp"
+        },
+        "jpg": {
+          "large_image_url": "https://cdn.myanimelist.net/images/anime/11/50453l.jpg",
+          "image_url": "https://cdn.myanimelist.net/images/anime/11/50453.jpg"
+        }
+      },
+      "score": 8.05,
+      "episodes": 25,
+      "status": "Finished Airing",
+      "type": "TV",
+      "duration": "24 min per ep",
+      "rating": "PG-13",
+      "genres": [
+        { "mal_id": 30, "name": "Sports" }
+      ],
+      "studios": [{ "name": "Production I.G" }],
+      "synopsis": "Kuroko Tetsuya, 'Pemain Keenam Bayangan' dari Kiseki no Sedai, bergabung dengan SMA Seirin dan Taiga Kagami demi menaklukkan rekan-rekan lamanya di turnamen nasional."
+    }
+  ]
+}

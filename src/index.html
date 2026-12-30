@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <title>FlipPlay — Temukan Cerita Favoritmu</title>
+    <meta name="description" content="Jelajahi anime, drama Asia, dan manga favorit dalam satu katalog hiburan sinematik." />
+    <link href="./css/output.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #08090d;
+        }
+        /* Custom scrollbar hiding */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Card glow effect */
+        .card-glow:hover {
+            box-shadow: 0 10px 30px -5px rgba(59, 130, 246, 0.35), 0 8px 12px -6px rgba(147, 51, 234, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-[#0b0f19] text-gray-100 antialiased min-h-screen flex flex-col selection:bg-blue-600 selection:text-white">
+
+    <!-- TOP ACADEMIC / DISCOVERY STATUS BAR -->
+    <div id="project-strip" class="bg-gradient-to-r from-blue-950 via-gray-900 to-purple-950 text-gray-300 text-xs py-2 px-4 border-b border-gray-800/80 font-medium flex items-center justify-center gap-2">
+        <span class="inline-flex items-center gap-1.5 bg-blue-500/20 text-blue-400 border border-blue-500/30 px-2.5 py-0.5 rounded-full text-[11px] font-semibold">
+            <span class="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse"></span>
+            Modul 2 Web Programming
+        </span>
+        <span class="hidden sm:inline text-gray-500">|</span>
+        <span class="text-[11px] sm:text-xs text-gray-300">The Vibe Grid • Discovery Engine Anime (Kitsu), Drama Asia (TVmaze) & Manga (Jikan API)</span>
+    </div>
+
+    <!-- MAIN STICKY NAVBAR -->
+    <header id="site-header" class="sticky top-0 z-50 bg-[#0d121f]/95 backdrop-blur-md border-b border-gray-800 shadow-xl transition-all">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-4">
+                
+                <!-- Logo & Brand (FlipPlay) -->
+                <div class="flex items-center gap-8">
+                    <a href="#beranda" class="flex items-center gap-2 group">
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-red-600 via-rose-600 to-red-800 flex items-center justify-center text-white shadow-lg shadow-red-500/25 group-hover:scale-105 transition duration-200">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                        <span class="text-2xl font-black tracking-tight text-white">Flip<span class="text-red-500">Play</span></span>
+                    </a>
+
+                    <!-- Desktop Nav Links (The Vibe Grid integrated inside) -->
+                    <nav class="hidden md:flex items-center space-x-6 text-sm font-semibold text-gray-300">
+                        <a href="#beranda" class="text-blue-400 hover:text-blue-300 transition flex items-center gap-1">Beranda</a>
+                        <a href="#trending" class="hover:text-white transition">Trending</a>
+                        <a href="#koleksi-api" class="hover:text-white transition">Koleksi FlipPlay</a>
+                        <a href="#vibe-grid" class="hover:text-white transition flex items-center gap-1.5">
+                            Jelajahi
+                        </a>
+                        <a href="#about" class="hover:text-white transition">Tentang & API</a>
+                    </nav>
+                </div>
+
+                <!-- Account actions: Modul 6 authentication -->
+                <div id="account-actions" class="hidden md:flex items-center gap-2 ml-auto">
+                    <a id="login-link" href="./login.html" class="px-4 py-2 rounded-xl border border-gray-700 text-sm font-bold text-gray-200 hover:bg-gray-800">Login</a>
+                    <a id="register-link" href="./register.html" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-sm font-bold text-white">Daftar</a>
+                    <span id="account-name" class="hidden text-sm text-gray-300"></span>
+                    <a id="creator-link" href="./creator-studio.html" class="hidden px-3 py-2 rounded-xl bg-purple-600/20 border border-purple-500/40 text-purple-300 text-sm font-bold">Creator Studio</a>
+                    <button id="logout-button" class="hidden px-3 py-2 rounded-xl border border-gray-700 text-sm text-gray-300 hover:bg-gray-800">Logout</button>
+                </div>
+                <!-- Right Side: Mobile Hamburger Menu -->
+                <div class="flex items-center gap-3 md:hidden">
+                    <button id="mobile-menu-btn" class="p-2 text-gray-300 hover:text-white hover:bg-gray-800 rounded-lg focus:outline-none" aria-label="Toggle Navigation">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#0d121f] border-t border-gray-800 px-6 py-4 space-y-3 text-sm font-semibold">
+            <a href="#beranda" class="block text-blue-400 py-1">Beranda</a>
+            <a href="#trending" class="block text-gray-300 hover:text-white py-1">Trending Media</a>
+            <a href="#koleksi-api" class="block text-gray-300 hover:text-white py-1">Koleksi FlipPlay</a>
+            <a href="#vibe-grid" class="block text-red-400 font-bold py-1">Jelajahi Koleksi</a>
+            <a href="#about" class="block text-gray-300 hover:text-white py-1">Tentang &amp; Sumber API</a>
+            <a id="mobile-login-link" href="./login.html" class="block text-gray-300 hover:text-white py-1">Login</a>
+            <a id="mobile-register-link" href="./register.html" class="block text-red-400 hover:text-red-300 py-1">Daftar</a>
+            <span id="mobile-account-name" class="hidden block text-gray-300 py-1"></span>
+            <a href="./creator-studio.html" id="mobile-creator-link" class="hidden block text-purple-300 hover:text-purple-200 py-1">Creator Studio</a>
+            <button id="mobile-logout-button" type="button" class="hidden block text-left text-gray-300 hover:text-white py-1">Logout</button>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        
+        <!-- HERO SPOTLIGHT CAROUSEL (Cinematic Showcase) -->
+        <section id="beranda" class="relative w-full overflow-hidden bg-black min-h-[500px] lg:min-h-[580px] flex items-center">
+            
+            <div id="hero-slider" class="relative w-full h-[520px] lg:h-[580px]">
+                
+                <!-- Slide 1: Shingeki no Kyojin (Anime) -->
+                <div class="hero-slide active absolute inset-0 transition-opacity duration-700 opacity-100 pointer-events-auto">
+                    <img 
+                        src="https://images.unsplash.com/photo-1578632767115-351597cf2477?q=80&w=1920&auto=format&fit=crop" 
+                        alt="Attack on Titan Backdrop" 
+                        class="w-full h-full object-cover object-center filter brightness-[0.4]">
+                    
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0b0f19] via-[#0b0f19]/50 to-transparent"></div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#0b0f19] via-[#0b0f19]/80 to-transparent w-full lg:w-3/4"></div>
+
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="container mx-auto px-6 lg:px-12 max-w-4xl space-y-4">
+                            <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
+                                <span class="bg-blue-600 text-white px-2.5 py-1 rounded-lg shadow">SPOTLIGHT ANIME</span>
+                                <span class="bg-amber-400 text-black px-2 py-0.5 rounded-lg font-black flex items-center gap-1">★ 9.0/10</span>
+                                <span class="bg-indigo-600/80 text-white px-2 py-0.5 rounded-lg">Wit Studio / MAPPA</span>
+                                <span class="text-gray-300">Action • Dark Fantasy</span>
+                            </div>
+
+                            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight drop-shadow-md">
+                                Shingeki no Kyojin (Attack on Titan)
+                            </h1>
+
+                            <div class="flex items-center gap-2 text-xs sm:text-sm text-blue-400 font-semibold">
+                                <span>Aksi Epik</span> • <span>Misteri Konspirasi</span> • <span>Kelangsungan Hidup</span>
+                            </div>
+
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed line-clamp-3 max-w-2xl">
+                                Umat manusia hidup di dalam dinding raksasa untuk berlindung dari monster Titan pemakan manusia. Ketika dinding tertembus, Eren Yeager bersumpah membasmi seluruh Titan demi kebebasan.
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-3 pt-3">
+                                <button onclick="switchVibeGridMedia('anime')" class="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold px-6 py-3 rounded-xl flex items-center gap-2 shadow-xl shadow-blue-500/25 transition transform hover:-translate-y-0.5">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                    Jelajahi Anime
+                                </button>
+                                <button onclick="openHeroModal(0)" class="bg-gray-800/80 hover:bg-gray-700 text-gray-200 border border-gray-600 font-bold px-5 py-3 rounded-xl flex items-center gap-2 backdrop-blur-sm transition">
+                                    Lihat Detail
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Queen of Tears (Drama Korea) -->
+                <div class="hero-slide absolute inset-0 transition-opacity duration-700 opacity-0 pointer-events-none">
+                    <img 
+                        src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1920&auto=format&fit=crop" 
+                        alt="Queen of Tears Backdrop" 
+                        class="w-full h-full object-cover object-center filter brightness-[0.35]">
+                    
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0b0f19] via-[#0b0f19]/50 to-transparent"></div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#0b0f19] via-[#0b0f19]/80 to-transparent w-full lg:w-3/4"></div>
+
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="container mx-auto px-6 lg:px-12 max-w-4xl space-y-4">
+                            <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
+                                <span class="bg-purple-600 text-white px-2.5 py-1 rounded-lg shadow">POPULER DRAMA ASIA</span>
+                                <span class="bg-amber-400 text-black px-2 py-0.5 rounded-lg font-black flex items-center gap-1">★ 8.3/10</span>
+                                <span class="bg-purple-900/80 text-purple-200 border border-purple-500/30 px-2 py-0.5 rounded-lg">tvN / Netflix</span>
+                                <span class="text-gray-300">16 Episode • Korea Selatan</span>
+                            </div>
+
+                            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight drop-shadow-md">
+                                Queen of Tears (눈물의 여왕)
+                            </h1>
+
+                            <div class="flex items-center gap-2 text-xs sm:text-sm text-purple-400 font-semibold">
+                                <span>Drama Korea</span> • <span>Romansa</span> • <span>Intrik Konglomerat</span>
+                            </div>
+
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed line-clamp-3 max-w-2xl">
+                                Kisah cinta penuh liku antara ratu pusat perbelanjaan konglomerat dan pengacara desa yang pintar ketika harus menghadapi krisis pernikahan yang memicu kembali rasa cinta mereka.
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-3 pt-3">
+                                <button onclick="switchVibeGridMedia('drama')" class="bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white font-bold px-6 py-3 rounded-xl flex items-center gap-2 shadow-xl shadow-purple-500/25 transition transform hover:-translate-y-0.5">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                    Jelajahi Drama
+                                </button>
+                                <button onclick="openHeroModal(1)" class="bg-gray-800/80 hover:bg-gray-700 text-gray-200 border border-gray-600 font-bold px-5 py-3 rounded-xl flex items-center gap-2 backdrop-blur-sm transition">
+                                    Lihat Detail
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: The Greatest Estate Developer (Manga/Webtoon) -->
+                <div class="hero-slide absolute inset-0 transition-opacity duration-700 opacity-0 pointer-events-none">
+                    <img 
+                        src="https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=1920&auto=format&fit=crop" 
+                        alt="The Greatest Estate Developer Backdrop" 
+                        class="w-full h-full object-cover object-center filter brightness-[0.35]">
+                    
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0b0f19] via-[#0b0f19]/50 to-transparent"></div>
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#0b0f19] via-[#0b0f19]/80 to-transparent w-full lg:w-3/4"></div>
+
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="container mx-auto px-6 lg:px-12 max-w-4xl space-y-4">
+                            <div class="flex flex-wrap items-center gap-2 text-xs font-bold">
+                                <span class="bg-pink-600 text-white px-2.5 py-1 rounded-lg shadow">TOP MANHWA & KOMIK</span>
+                                <span class="bg-amber-400 text-black px-2 py-0.5 rounded-lg font-black flex items-center gap-1">★ 8.6/10</span>
+                                <span class="bg-pink-900/80 text-pink-200 border border-pink-500/30 px-2 py-0.5 rounded-lg">Naver Webtoon</span>
+                                <span class="text-gray-300">220+ Chapter • Isekai</span>
+                            </div>
+
+                            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight drop-shadow-md">
+                                The Greatest Estate Developer
+                            </h1>
+
+                            <div class="flex items-center gap-2 text-xs sm:text-sm text-pink-400 font-semibold">
+                                <span>Manhwa</span> • <span>Komedi</span> • <span>Pembangunan Kerajaan</span> • <span>Fantasi</span>
+                            </div>
+
+                            <p class="text-gray-300 text-sm sm:text-base leading-relaxed line-clamp-3 max-w-2xl">
+                                Mahasiswa teknik sipil Kim Su-ho bereinkarnasi ke dalam novel fantasi sebagai bangsawan pemalas yang terancam bangkrut, lalu memanfaatkan ilmu teknik modern untuk merancang wilayahnya.
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-3 pt-3">
+                                <button onclick="switchVibeGridMedia('manga')" class="bg-gradient-to-r from-pink-600 to-purple-600 hover:from-pink-700 hover:to-purple-700 text-white font-bold px-6 py-3 rounded-xl flex items-center gap-2 shadow-xl shadow-pink-500/25 transition transform hover:-translate-y-0.5">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                    Jelajahi Manga
+                                </button>
+                                <button onclick="openHeroModal(2)" class="bg-gray-800/80 hover:bg-gray-700 text-gray-200 border border-gray-600 font-bold px-5 py-3 rounded-xl flex items-center gap-2 backdrop-blur-sm transition">
+                                    Lihat Detail
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Slide Navigation Buttons -->
+            <button id="prev-slide" class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/50 hover:bg-blue-600 text-white flex items-center justify-center border border-gray-700 transition" aria-label="Slide Sebelumnya">❮</button>
+            <button id="next-slide" class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-black/50 hover:bg-blue-600 text-white flex items-center justify-center border border-gray-700 transition" aria-label="Slide Selanjutnya">❯</button>
+
+            <!-- Slide Dots -->
+            <div class="absolute bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2">
+                <button class="slide-dot w-8 h-2 rounded-full bg-blue-500 transition-all duration-300" data-index="0"></button>
+                <button class="slide-dot w-2 h-2 rounded-full bg-gray-600 hover:bg-gray-400 transition-all duration-300" data-index="1"></button>
+                <button class="slide-dot w-2 h-2 rounded-full bg-gray-600 hover:bg-gray-400 transition-all duration-300" data-index="2"></button>
+            </div>
+        </section>
+
+        <!-- SECTION 1: TRENDING SEKARANG (Horizontal Carousel Shelf) -->
+        <section id="trending" class="py-10 px-4 lg:px-8 container mx-auto">
+            <div class="flex items-center justify-between mb-5 border-b border-gray-800 pb-3">
+                <div class="flex items-center gap-3">
+                    <span class="w-2.5 h-6 bg-gradient-to-b from-blue-500 to-purple-500 rounded-sm"></span>
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-white flex items-center gap-2">
+                            Sedang Banyak Ditonton
+                            <span class="text-[10px] bg-blue-500/20 text-blue-400 border border-blue-500/30 px-2 py-0.5 rounded font-bold uppercase tracking-wider">Top Picks</span>
+                        </h2>
+                        <p class="text-xs text-gray-400 mt-0.5">Pilihan populer yang sedang ramai dibicarakan</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="scroll-trending-left" class="w-8 h-8 rounded-lg bg-gray-800 hover:bg-blue-600 text-gray-300 hover:text-white flex items-center justify-center transition text-xs font-bold">❮</button>
+                    <button id="scroll-trending-right" class="w-8 h-8 rounded-lg bg-gray-800 hover:bg-blue-600 text-gray-300 hover:text-white flex items-center justify-center transition text-xs font-bold">❯</button>
+                </div>
+            </div>
+
+            <!-- Horizontal Container (Verified 200 Images) -->
+            <div id="trending-container" class="flex gap-4 overflow-x-auto no-scrollbar py-2 scroll-smooth">
+                <!-- Rendered dynamically by main.js -->
+            </div>
+        </section>
+
+        <!-- SECTION 1B: KOLEKSI FLIPPLAY (Katalog Database Laravel REST API - Modul 6) -->
+        <section id="koleksi-api" class="py-10 px-4 lg:px-8 container mx-auto scroll-mt-20">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5 border-b border-gray-800 pb-3">
+                <div class="flex items-center gap-3">
+                    <span class="w-2.5 h-6 bg-gradient-to-b from-red-500 to-purple-600 rounded-sm"></span>
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-white flex items-center gap-2">
+                            Koleksi FlipPlay
+                            <span class="text-[10px] bg-red-500/20 text-red-400 border border-red-500/30 px-2 py-0.5 rounded font-bold uppercase tracking-wider">Laravel API</span>
+                        </h2>
+                        <p id="api-catalog-status" class="text-xs text-gray-400 mt-0.5">Memuat katalog dari database...</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="refresh-api-catalog" type="button" class="px-3.5 py-2 rounded-xl bg-gray-800 hover:bg-gray-700 border border-gray-700 text-gray-200 text-xs font-bold transition cursor-pointer">
+                        Muat Ulang Katalog
+                    </button>
+                </div>
+            </div>
+
+            <div id="api-catalog-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <!-- Rendered dynamically by home-auth.js from GET /api/media -->
+            </div>
+        </section>
+
+        <!-- SECTION 2: THE VIBE GRID (Directly Integrated into Beranda) -->
+        <section id="vibe-grid" class="py-12 px-4 sm:px-6 container mx-auto scroll-mt-20">
+            
+            <!-- Header Banner Section -->
+            <div class="text-center max-w-3xl mx-auto mb-8 pt-4">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-semibold mb-4">
+                    <span class="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span>
+                    <span id="api-title-badge">THE VIBE GRID • KATALOG HIBURAN</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">
+                    Temukan <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-rose-600">Tontonan Favoritmu</span>
+                </h2>
+                <p id="page-subtitle" class="text-gray-400 text-sm md:text-base leading-relaxed">
+                    Jelajahi anime, drama Asia, dan manga pilihan. Cari berdasarkan judul atau temukan cerita baru sesuai suasana hatimu.
+                </p>
+            </div>
+
+            <!-- Media Type Navigation Tabs (Rubrik 2: Anime, Manga, Drama Asia) -->
+            <nav class="flex justify-center mb-8" aria-label="Pilihan Jenis Media FlipPlay">
+                <div class="inline-flex p-1.5 bg-[#121828] backdrop-blur-md rounded-2xl border border-gray-700/80 shadow-2xl gap-2">
+                    <button 
+                        id="tab-anime" 
+                        type="button" 
+                        data-media="anime" 
+                        class="media-tab px-5 py-2.5 rounded-xl font-bold text-sm transition duration-200 flex items-center gap-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white shadow-lg shadow-blue-500/25 ring-2 ring-blue-400 cursor-pointer"
+                    >
+                        <span>Anime</span>
+                    </button>
+                    <button 
+                        id="tab-manga" 
+                        type="button" 
+                        data-media="manga" 
+                        class="media-tab px-5 py-2.5 rounded-xl font-bold text-sm transition duration-200 flex items-center gap-2 text-gray-400 hover:text-white hover:bg-gray-700/60 cursor-pointer"
+                    >
+                        <span>Manga</span>
+                    </button>
+                    <button 
+                        id="tab-drama" 
+                        type="button" 
+                        data-media="drama" 
+                        class="media-tab px-5 py-2.5 rounded-xl font-bold text-sm transition duration-200 flex items-center gap-2 text-gray-400 hover:text-white hover:bg-gray-700/60 cursor-pointer"
+                    >
+                        <span>Drama Asia</span>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Search & Aura Discovery Controls -->
+            <div class="bg-[#121828]/90 backdrop-blur-md rounded-2xl p-6 shadow-2xl border border-gray-700/80 max-w-5xl mx-auto mb-10">
+                <!-- Unified Search -->
+                <div class="relative mb-6">
+                    <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-gray-400">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        class="w-full pl-12 pr-12 py-3.5 bg-[#0b0f19] border border-gray-600 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent text-white placeholder-gray-400 text-sm sm:text-base transition duration-200 outline-none" 
+                        placeholder="Cari judul anime, manga, atau drama favoritmu..."
+                        autocomplete="off"
+                    >
+                    <button 
+                        id="clear-search-btn" 
+                        class="hidden absolute inset-y-0 right-0 pr-4 flex items-center text-gray-400 hover:text-white transition"
+                        title="Hapus teks pencarian"
+                    >
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Aura-Based Discovery Filters -->
+                <div class="space-y-3">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gray-400 flex items-center gap-1.5">
+                            Pilih Kategori:
+                        </span>
+                        <span id="results-count" class="text-xs text-gray-400 font-medium">Memuat data...</span>
+                    </div>
+
+                    <!-- Aura Filter Buttons (Injected dynamically by vibe-grid.js) -->
+                    <div class="flex flex-wrap gap-2.5" id="aura-filters">
+                        <!-- Populated by vibe-grid.js -->
+                    </div>
+                </div>
+
+                <!-- Status API tetap terlihat; alat pengujian disimpan agar area katalog lebih rapi. -->
+                <div class="api-toolbar mt-5 pt-4 border-t border-gray-700/70 flex flex-wrap items-center justify-between gap-3 text-xs">
+                    <span id="data-source-badge" class="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 font-medium flex items-center gap-1">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                        Kitsu Anime API Live
+                    </span>
+                    <details class="api-tools">
+                        <summary>Pengaturan data</summary>
+                        <div class="api-tools-panel">
+                            <button id="switch-api-btn" type="button" class="px-2.5 py-1 rounded bg-blue-500/10 hover:bg-blue-500/20 text-blue-300 border border-blue-500/30 transition flex items-center gap-1 cursor-pointer" title="Beralih sumber API live">
+                                🔄 <span id="switch-api-label">Coba Jikan API</span>
+                            </button>
+                            <button id="simulate-error-btn" type="button" class="px-2.5 py-1 rounded bg-amber-500/10 hover:bg-amber-500/20 text-amber-300 border border-amber-500/30 transition flex items-center gap-1 cursor-pointer" title="Simulasikan error response API demi pengujian Rubrik 3">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16.5c-.77 1.333.192 3 1.732 3z" /></svg>
+                                Simulasi Error
+                            </button>
+                            <button id="refresh-btn" type="button" class="px-2.5 py-1 rounded bg-gray-700 hover:bg-gray-600 text-gray-300 hover:text-white transition flex items-center gap-1 cursor-pointer" title="Muat ulang data dari API">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581a8.003 8.003 0 01-15.357-2m15.357 2H15" /></svg>
+                                Refresh
+                            </button>
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+            <!-- Dynamic Content Area -->
+            <div id="content-area" class="max-w-7xl mx-auto">
+                <!-- Loading State -->
+                <div id="loading-state" class="py-16 text-center">
+                    <div class="inline-block relative mb-4">
+                        <div class="w-16 h-16 border-4 border-blue-500/20 border-t-blue-500 rounded-full animate-spin"></div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <span class="text-xl">✨</span>
+                        </div>
+                    </div>
+                    <h3 id="loading-title" class="text-xl font-bold text-gray-200 mb-2">Memuat Data Anime...</h3>
+                    <p id="loading-description" class="text-sm text-gray-400 max-w-md mx-auto">
+                        Mengambil koleksi anime dari Kitsu REST API dengan asynchronous fetch.
+                    </p>
+
+                    <!-- Skeleton Cards Preview -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-10 max-w-6xl mx-auto opacity-60">
+                        <div class="bg-gray-800 rounded-2xl h-80 animate-pulse border border-gray-700/60 p-4 flex flex-col justify-between">
+                            <div class="w-full h-44 bg-gray-700 rounded-xl"></div>
+                            <div class="space-y-2 mt-3">
+                                <div class="h-4 bg-gray-700 rounded w-3/4"></div>
+                                <div class="h-3 bg-gray-700 rounded w-1/2"></div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-800 rounded-2xl h-80 animate-pulse border border-gray-700/60 p-4 flex flex-col justify-between hidden sm:flex">
+                            <div class="w-full h-44 bg-gray-700 rounded-xl"></div>
+                            <div class="space-y-2 mt-3">
+                                <div class="h-4 bg-gray-700 rounded w-3/4"></div>
+                                <div class="h-3 bg-gray-700 rounded w-1/2"></div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-800 rounded-2xl h-80 animate-pulse border border-gray-700/60 p-4 flex flex-col justify-between hidden md:flex">
+                            <div class="w-full h-44 bg-gray-700 rounded-xl"></div>
+                            <div class="space-y-2 mt-3">
+                                <div class="h-4 bg-gray-700 rounded w-3/4"></div>
+                                <div class="h-3 bg-gray-700 rounded w-1/2"></div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-800 rounded-2xl h-80 animate-pulse border border-gray-700/60 p-4 flex flex-col justify-between hidden lg:flex">
+                            <div class="w-full h-44 bg-gray-700 rounded-xl"></div>
+                            <div class="space-y-2 mt-3">
+                                <div class="h-4 bg-gray-700 rounded w-3/4"></div>
+                                <div class="h-3 bg-gray-700 rounded w-1/2"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Error State -->
+                <div id="error-state" class="hidden py-12 px-6 max-w-xl mx-auto text-center bg-gray-800/90 border border-red-500/40 rounded-2xl shadow-2xl">
+                    <div class="w-16 h-16 bg-red-500/10 text-red-400 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-red-500/20">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                        </svg>
+                    </div>
+                    <h3 id="error-title" class="text-2xl font-bold text-white mb-2">Gagal Memuat Data Anime</h3>
+                    <p id="error-message" class="text-sm text-red-300/90 mb-6 bg-red-950/40 p-3 rounded-lg border border-red-800/40 font-mono break-words">
+                        Terjadi kesalahan saat menghubungi API.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center gap-3">
+                        <button 
+                            id="retry-btn" 
+                            class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-6 rounded-xl shadow-lg transition duration-200 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 cursor-pointer"
+                        >
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                            </svg>
+                            Coba Lagi (Retry)
+                        </button>
+                        <button 
+                            id="fallback-btn" 
+                            class="bg-gray-700 hover:bg-gray-600 text-gray-200 font-semibold py-2.5 px-6 rounded-xl shadow-lg transition duration-200 flex items-center justify-center gap-2 cursor-pointer"
+                        >
+                            <span>📁</span> <span id="fallback-btn-label">Gunakan Data Cadangan (Offline Fallback)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Empty State -->
+                <div id="empty-state" class="hidden py-16 px-6 text-center max-w-md mx-auto">
+                    <div class="w-20 h-20 bg-gray-800 text-gray-500 rounded-3xl flex items-center justify-center mx-auto mb-5 border border-gray-700">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+                        </svg>
+                    </div>
+                    <h3 id="empty-title" class="text-xl font-bold text-white mb-2">Media tidak ditemukan</h3>
+                    <p id="empty-description" class="text-sm text-gray-400 mb-6 leading-relaxed">
+                        Tidak ada data yang sesuai dengan kata kunci pencarian dan filter aktif. Silakan coba kata kunci lain.
+                    </p>
+                    <button 
+                        id="reset-filters-btn" 
+                        type="button" 
+                        class="bg-blue-600/90 hover:bg-blue-600 text-white text-sm font-semibold py-2.5 px-6 rounded-xl transition shadow-lg cursor-pointer"
+                    >
+                        Reset Pencarian &amp; Filter
+                    </button>
+                </div>
+
+                <!-- Main Dynamic Grid Container (DOM Rendering Target for Anime, Manga, Drama Asia) -->
+                <div id="anime-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <!-- Dynamically rendered by vibe-grid.js via template literals, map(), and join() -->
+                </div>
+
+                <!-- Pagination / Load More Section -->
+                <div id="pagination-container" class="mt-12 text-center pb-8 hidden">
+                    <button 
+                        id="load-more-btn" 
+                        type="button" 
+                        class="inline-flex items-center justify-center gap-2.5 px-8 py-3.5 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white font-bold text-sm rounded-xl shadow-lg shadow-blue-500/25 transition duration-200 transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                    >
+                        <span id="load-more-icon">📥</span>
+                        <span id="load-more-label">Muat Lebih Banyak</span>
+                        <span id="load-more-spinner" class="hidden w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></span>
+                    </button>
+                    <p id="pagination-info" class="mt-3 text-xs text-gray-400"></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL DETAIL MEDIA (Live API Data Modal) -->
+    <div id="anime-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div id="modal-container" class="bg-[#121828] rounded-2xl max-w-2xl w-full border border-gray-700 shadow-2xl overflow-hidden transform transition-all duration-300 scale-95 opacity-0">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-center p-5 border-b border-gray-700 bg-gray-900/80">
+                <h3 id="modal-title" class="text-xl font-bold text-white truncate pr-4">Detail Media</h3>
+                <button id="modal-close-btn" class="text-gray-400 hover:text-white p-1 rounded-lg hover:bg-gray-800 transition cursor-pointer" aria-label="Tutup Modal">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <!-- Modal Body -->
+            <div class="p-6 max-h-[75vh] overflow-y-auto space-y-5" id="modal-body">
+                <!-- Injected via JavaScript -->
+            </div>
+            <!-- Modal Footer -->
+            <div class="p-4 border-t border-gray-700 bg-gray-900/60 flex justify-end">
+                <button id="modal-close-footer-btn" class="px-5 py-2 rounded-xl bg-gray-700 hover:bg-gray-600 text-white text-sm font-semibold transition cursor-pointer">
+                    Tutup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CLEAN PROFESSIONAL ACADEMIC FOOTER -->
+    <footer id="about" class="bg-[#080b12] border-t border-gray-800 pt-12 pb-8 text-gray-400 text-xs mt-12">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8 pb-8 border-b border-gray-800/80">
+                <!-- Col 1: Platform Info -->
+                <div class="md:col-span-2 space-y-3">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-red-600 to-rose-800 flex items-center justify-center text-white font-bold text-sm">
+                            FP
+                        </div>
+                        <span class="text-xl font-black tracking-tight text-white">Flip<span class="text-red-500">Play</span></span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed max-w-md">
+                        Platform integrasi katalog digital modern yang menggabungkan data Anime, Drama Asia, dan Manga dalam satu antarmuka interaktif responsif berbasis REST API.
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1 text-[11px] text-gray-400 font-mono">
+                        <span class="bg-gray-800/80 border border-gray-700 px-2 py-0.5 rounded">Tailwind CSS v4</span>
+                        <span class="bg-gray-800/80 border border-gray-700 px-2 py-0.5 rounded">Vanilla JS</span>
+                        <span class="bg-gray-800/80 border border-gray-700 px-2 py-0.5 rounded">REST API Client</span>
+                        <span class="bg-gray-800/80 border border-gray-700 px-2 py-0.5 rounded">Offline Fallback</span>
+                    </div>
+                </div>
+
+                <!-- Col 2: Navigasi Proyek -->
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-3 uppercase tracking-wider">Navigasi Halaman</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#beranda" class="hover:text-blue-400 transition">Beranda Utama</a></li>
+                        <li><a href="#trending" class="hover:text-blue-400 transition">Media Trending</a></li>
+                        <li><button onclick="switchVibeGridMedia('anime')" class="hover:text-blue-400 transition text-left cursor-pointer">Katalog Anime</button></li>
+                        <li><button onclick="switchVibeGridMedia('drama')" class="hover:text-blue-400 transition text-left cursor-pointer">Katalog Drama Asia</button></li>
+                        <li><button onclick="switchVibeGridMedia('manga')" class="hover:text-blue-400 transition text-left cursor-pointer">Katalog Manga</button></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Sumber API Resmi -->
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-3 uppercase tracking-wider">Sumber REST API</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="https://kitsu.io/api/edge" target="_blank" rel="noopener" class="hover:text-white transition">Kitsu Anime &amp; Manga API</a></li>
+                        <li><a href="https://www.tvmaze.com/api" target="_blank" rel="noopener" class="hover:text-white transition">TVmaze REST API</a></li>
+                        <li><a href="https://api.jikan.moe/v4" target="_blank" rel="noopener" class="hover:text-white transition">Jikan API v4</a></li>
+                        <li class="pt-2 text-gray-500">Tugas Praktikum Pemrograman Web Semester 5</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-gray-500 text-[11px]">
+                <p>&copy; 2026 FlipPlay – The Vibe Grid. Hak Cipta Dilindungi Undang-Undang.</p>
+                <p>Dikembangkan untuk Pembelajaran Pemrograman Web &amp; Arsitektur Frontend.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts: Main Landing Helper & The Vibe Grid Live Engine -->
+    <script src="./js/main.js"></script>
+    <script src="./js/vibe-grid.js"></script>
+    <script src="./js/config.js"></script>
+    <script src="./js/api.js"></script>
+    <script src="./js/home-auth.js"></script>
+</body>
+</html>
